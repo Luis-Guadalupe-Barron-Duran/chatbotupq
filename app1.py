@@ -1,10 +1,13 @@
 import os
 import json
 import logging
+import re
+import unicodedata
 from logging.handlers import RotatingFileHandler
 import joblib
 import pandas as pd
 import streamlit as st
+from sklearn.metrics.pairwise import cosine_similarity
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODELS_DIR = os.path.join(BASE_DIR, "Models")
@@ -12,6 +15,33 @@ LOGS_DIR = os.path.join(BASE_DIR, "Logs")
 DATA_PATH = os.path.join(BASE_DIR, "Data", "Dataset_UPQ_v2.csv")
 LOGO_UPQ = os.path.join(BASE_DIR, "Frontend", "Assets", "UPQ-Logo.png")
 LOGO_CARDENAL = os.path.join(BASE_DIR, "Frontend", "Assets", "Cardenal.png")
+
+PALABRAS_VACIAS = {
+    "a", "al", "algo", "como", "con", "cual", "cuales", "cuando", "de",
+    "del", "donde", "el", "ella", "en", "es", "esta", "este", "la", "las",
+    "le", "lo", "los", "me", "mi", "mis", "para", "por", "que", "quien",
+    "se", "si", "son", "su", "sus", "te", "tu", "un", "una", "uno", "unos",
+    "unas", "y"
+}
+
+UMBRAL_SIMILITUD = 0.30
+
+
+def extraer_terminos(texto):
+    texto_normalizado = unicodedata.normalize("NFKD", texto.casefold())
+    texto_sin_acentos = "".join(
+        caracter
+        for caracter in texto_normalizado
+        if not unicodedata.combining(caracter)
+    )
+    return {
+        termino
+        for termino in re.findall(r"[a-z0-9]+", texto_sin_acentos)
+        if len(termino) >= 3
+        and not termino.isdigit()
+        and termino not in PALABRAS_VACIAS
+    }
+
 
 os.makedirs(LOGS_DIR, exist_ok=True)
 logger = logging.getLogger("chatbot")
@@ -67,9 +97,20 @@ def cargar_recursos():
         .set_index("intencion")["respuesta"]
         .to_dict()
     )
-    return modelo, vectorizador, respuestas
+    preguntas = df["pregunta"].dropna().astype(str)
+    matriz_preguntas = vectorizador.transform(preguntas)
+    vocabulario_preguntas = set()
+    for pregunta in preguntas:
+        vocabulario_preguntas.update(extraer_terminos(pregunta))
+    return modelo, vectorizador, respuestas, matriz_preguntas, vocabulario_preguntas
 
-modelo, vectorizador, respuestas_por_intencion = cargar_recursos()
+(
+    modelo,
+    vectorizador,
+    respuestas_por_intencion,
+    matriz_preguntas,
+    vocabulario_preguntas
+) = cargar_recursos()
 UMBRAL_CONFIANZA = 0.35
 
 with st.sidebar:
@@ -108,12 +149,31 @@ if prompt := st.chat_input("Escribe tu pregunta aquí..."):
         st.markdown(prompt)
 
     texto_tfidf = vectorizador.transform([prompt])
+    terminos_reconocidos = sorted(extraer_terminos(prompt) & vocabulario_preguntas)
+    similitud_maxima = 0.0
+    if texto_tfidf.nnz:
+        similitud_maxima = float(
+            cosine_similarity(texto_tfidf, matriz_preguntas).max()
+        )
+
     probabilidades = modelo.predict_proba(texto_tfidf)[0]
     indice_max = probabilidades.argmax()
     confianza = float(probabilidades[indice_max])
     intencion = modelo.classes_[indice_max]
 
-    if confianza < UMBRAL_CONFIANZA:
+    if not terminos_reconocidos:
+        respuesta_bot = (
+            "No encontré términos relacionados con la información de la UPQ. "
+            "¿Podrías reformular tu pregunta?"
+        )
+        decision = "RECHAZAR: no hay términos informativos reconocidos"
+    elif similitud_maxima < UMBRAL_SIMILITUD:
+        respuesta_bot = (
+            "No estoy seguro de haber entendido tu duda. "
+            "¿Podrías reformularla o preguntar sobre trámites, ubicaciones o carreras de la UPQ?"
+        )
+        decision = "RECHAZAR: similitud menor al umbral"
+    elif confianza < UMBRAL_CONFIANZA:
         respuesta_bot = (
             "No estoy seguro de haber entendido tu duda. "
             "¿Podrías reformularla o preguntar sobre trámites, ubicaciones o carreras de la UPQ?"
@@ -141,6 +201,9 @@ if prompt := st.chat_input("Escribe tu pregunta aquí..."):
         "  Pregunta: %s\n"
         "  Intención elegida: %s (confianza: %.2f%%)\n"
         "  Umbral configurado: %.2f%%\n"
+        "  Términos reconocidos: %s\n"
+        "  Similitud máxima con preguntas conocidas: %.2f%%\n"
+        "  Umbral de similitud: %.2f%%\n"
         "  Decisión: %s\n"
         "  Mejores intenciones:\n%s\n"
         "  Respuesta entregada: %s",
@@ -148,6 +211,9 @@ if prompt := st.chat_input("Escribe tu pregunta aquí..."):
         str(intencion),
         confianza * 100,
         UMBRAL_CONFIANZA * 100,
+        json.dumps(terminos_reconocidos, ensure_ascii=False),
+        similitud_maxima * 100,
+        UMBRAL_SIMILITUD * 100,
         decision,
         detalle_predicciones,
         json.dumps(respuesta_bot, ensure_ascii=False)

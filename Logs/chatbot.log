@@ -68,3 +68,107 @@
   - historia_modelo: 15.50%
   - mision_vision: 8.48%
   Respuesta entregada: "Puedes contactar a la UPQ en el portal oficial upq.edu.mx. Teléfono: 442 101 9000 . Correo de informes: recepcion@upq.mx . Redes sociales oficiales: Facebook:@UPQoficial Instagram:@soyupq"
+2026-11-29 17:10:34 | INFO | Consulta del usuario
+  Pregunta: "tripodedinamico"
+  Intención elegida: contacto (confianza: 65.54%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 19.36%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - contacto: 65.54%
+  - modelo_competencias: 17.64%
+  - historia_modelo: 13.93%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
+2026-11-29 17:10:41 | INFO | Consulta del usuario
+  Pregunta: "como puedo llegar?"
+  Intención elegida: ubicacion (confianza: 68.31%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["llegar", "puedo"]
+  Similitud máxima con preguntas conocidas: 63.87%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - ubicacion: 68.31%
+  - modelo_competencias: 15.31%
+  - contacto: 8.33%
+  Respuesta entregada: "La UPQ se ubica en Carretera Estatal 420 S/N, El Rosario, C.P. 76240, El Marqués, Querétaro."
+2026-11-29 17:18:38 | INFO | Consulta del usuario
+  Pregunta: "Cómo puedo llegar a Yucatan?"
+  Intención elegida: ubicacion (confianza: 68.16%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["llegar", "puedo"]
+  Similitud máxima con preguntas conocidas: 72.12%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - ubicacion: 68.16%
+  - modelo_competencias: 15.37%
+  - contacto: 8.06%
+  Respuesta entregada: "La UPQ se ubica en Carretera Estatal 420 S/N, El Rosario, C.P. 76240, El Marqués, Querétaro."
+2026-11-29 17:18:45 | INFO | Consulta del usuario
+  Pregunta: "Como puedo caer en la upq?"
+  Intención elegida: ubicacion (confianza: 70.87%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["puedo", "upq"]
+  Similitud máxima con preguntas conocidas: 36.38%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - ubicacion: 70.87%
+  - modelo_competencias: 9.13%
+  - contacto: 8.68%
+  Respuesta entregada: "La UPQ se ubica en Carretera Estatal 420 S/N, El Rosario, C.P. 76240, El Marqués, Querétaro."
+2026-11-29 17:18:50 | INFO | Consulta del usuario
+  Pregunta: "Que carreras hay?"
+  Intención elegida: carreras (confianza: 49.69%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["carreras", "hay"]
+  Similitud máxima con preguntas conocidas: 68.88%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - carreras: 49.69%
+  - duracion_programas: 40.12%
+  - historia_modelo: 3.49%
+  Respuesta entregada: "La UPQ ofrece, entre otras: Ingeniería Mecatrónica, Ingeniería en Tecnología Automotriz, Licenciatura en Negocios Internacionales, Ingeniería en Tecnologías de la información e innovación digital, Ingeniería en inteligencia artificial y datos, Licenciatura en administración y Licenciatura en comercio internacional y aduanas"
+2026-11-29 17:18:56 | INFO | Consulta del usuario
+  Pregunta: "Que puedes cursar en la upq?"
+  Intención elegida: ubicacion (confianza: 70.88%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["puedes", "upq"]
+  Similitud máxima con preguntas conocidas: 46.11%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - ubicacion: 70.88%
+  - historia_modelo: 13.24%
+  - mision_vision: 6.86%
+  Respuesta entregada: "La UPQ se ubica en Carretera Estatal 420 S/N, El Rosario, C.P. 76240, El Marqués, Querétaro."
+2026-11-29 17:19:05 | INFO | Consulta del usuario
+  Pregunta: "Que se puede estudiar?"
+  Intención elegida: carreras (confianza: 45.89%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["estudiar", "puede"]
+  Similitud máxima con preguntas conocidas: 78.85%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - carreras: 45.89%
+  - duracion_programas: 36.18%
+  - estancias_estadia: 8.27%
+  Respuesta entregada: "La UPQ ofrece, entre otras: Ingeniería Mecatrónica, Ingeniería en Tecnología Automotriz, Licenciatura en Negocios Internacionales, Ingeniería en Tecnologías de la información e innovación digital, Ingeniería en inteligencia artificial y datos, Licenciatura en administración y Licenciatura en comercio internacional y aduanas"
+2026-11-29 17:19:14 | INFO | Consulta del usuario
+  Pregunta: "Que competencias tiene?"
+  Intención elegida: modelo_competencias (confianza: 67.01%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["competencias", "tiene"]
+  Similitud máxima con preguntas conocidas: 53.73%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - modelo_competencias: 67.01%
+  - carreras: 19.65%
+  - acreditaciones: 7.43%
+  Respuesta entregada: "La UPQ aplica un modelo pedagógico basado en competencias, como varias instituciones europeas. Este modelo permite que el alumno y la empresa que lo contrate conozcan con precisión sus capacidades y habilidades en relación con certificaciones o recomendaciones de la industria. Los planes curriculares están diseñados para acreditar el dominio de competencias profesionales en áreas científico-tecnológicas, culturales y sociales."

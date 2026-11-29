@@ -13,8 +13,13 @@ REGISTRO DEL CHATBOT
 
 El comportamiento del modelo se guarda en `Logs/chatbot.log`. Cada consulta
 registra la pregunta, la intención elegida, su confianza, el umbral, las tres
-intenciones más probables, la decisión de responder o rechazar y la respuesta
-entregada. El archivo rota al llegar a 1 MB y conserva hasta cinco respaldos.
+intenciones más probables, los términos reconocidos, la similitud con preguntas
+conocidas, la decisión de responder o rechazar y la respuesta entregada. El
+archivo rota al llegar a 1 MB y conserva hasta cinco respaldos.
+
+El chatbot rechaza preguntas sin términos informativos conocidos o con menos de
+30 % de similitud con las preguntas del conjunto de datos. Estos umbrales se
+pueden ajustar en `app1.py` después de probar preguntas válidas y fuera de tema.
 
 El registro se guarda localmente e incluye las preguntas y respuestas; evita
 compartirlo si contiene información privada.
