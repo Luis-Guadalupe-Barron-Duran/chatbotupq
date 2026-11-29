@@ -1,0 +1,70 @@
+2026-11-29 16:36:02 | INFO | Consulta del usuario
+  Pregunta: "Moritacorp"
+  Intención elegida: contacto (confianza: 57.70%)
+  Umbral configurado: 35.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - contacto: 57.70%
+  - acreditaciones: 27.75%
+  - modelo_competencias: 8.46%
+  Respuesta entregada: "Puedes contactar a la UPQ en el portal oficial upq.edu.mx. Teléfono: 442 101 9000 . Correo de informes: recepcion@upq.mx . Redes sociales oficiales: Facebook:@UPQoficial Instagram:@soyupq"
+2026-11-29 16:36:23 | INFO | Consulta del usuario
+  Pregunta: "chatito de nueva yorki"
+  Intención elegida: contacto (confianza: 67.91%)
+  Umbral configurado: 35.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - contacto: 67.91%
+  - historia_modelo: 14.60%
+  - mision_vision: 7.97%
+  Respuesta entregada: "Puedes contactar a la UPQ en el portal oficial upq.edu.mx. Teléfono: 442 101 9000 . Correo de informes: recepcion@upq.mx . Redes sociales oficiales: Facebook:@UPQoficial Instagram:@soyupq"
+2026-11-29 16:36:43 | INFO | Consulta del usuario
+  Pregunta: "Sora le gana a Riku?"
+  Intención elegida: horarios (confianza: 80.62%)
+  Umbral configurado: 35.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - horarios: 80.62%
+  - historia_modelo: 16.79%
+  - duracion_programas: 0.60%
+  Respuesta entregada: "El horario de clases depende de la carrera y el grupo; las clases se imparten en turno matutino de 7:00 am a 1:40 pm y en turno vespertino de 2:00 pm a 8:40 pm, además de turno sabatino de 7:00 am a 5:00 pm. El horario de oficinas administrativas: 8:00 am a 4:00 pm."
+2026-11-29 16:36:55 | INFO | Consulta del usuario
+  Pregunta: "gfergd3rastdgthf3rw4etgdrwetgse4wtrsth"
+  Intención elegida: carreras (confianza: 65.40%)
+  Umbral configurado: 35.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - carreras: 65.40%
+  - historia_modelo: 23.24%
+  - duracion_programas: 7.89%
+  Respuesta entregada: "La UPQ ofrece, entre otras: Ingeniería Mecatrónica, Ingeniería en Tecnología Automotriz, Licenciatura en Negocios Internacionales, Ingeniería en Tecnologías de la información e innovación digital, Ingeniería en inteligencia artificial y datos, Licenciatura en administración y Licenciatura en comercio internacional y aduanas"
+2026-11-29 16:37:28 | INFO | Consulta del usuario
+  Pregunta: "¿Cómo puedo llegar?"
+  Intención elegida: ubicacion (confianza: 74.05%)
+  Umbral configurado: 35.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - ubicacion: 74.05%
+  - modelo_competencias: 9.36%
+  - contacto: 9.08%
+  Respuesta entregada: "La UPQ se ubica en Carretera Estatal 420 S/N, El Rosario, C.P. 76240, El Marqués, Querétaro."
+2026-11-29 16:46:43 | INFO | Consulta del usuario
+  Pregunta: "412444124"
+  Intención elegida: contacto (confianza: 72.68%)
+  Umbral configurado: 35.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - contacto: 72.68%
+  - historia_modelo: 15.85%
+  - carreras: 8.46%
+  Respuesta entregada: "Puedes contactar a la UPQ en el portal oficial upq.edu.mx. Teléfono: 442 101 9000 . Correo de informes: recepcion@upq.mx . Redes sociales oficiales: Facebook:@UPQoficial Instagram:@soyupq"
+2026-11-29 16:46:46 | INFO | Consulta del usuario
+  Pregunta: "21"
+  Intención elegida: contacto (confianza: 71.15%)
+  Umbral configurado: 35.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - contacto: 71.15%
+  - historia_modelo: 15.50%
+  - mision_vision: 8.48%
+  Respuesta entregada: "Puedes contactar a la UPQ en el portal oficial upq.edu.mx. Teléfono: 442 101 9000 . Correo de informes: recepcion@upq.mx . Redes sociales oficiales: Facebook:@UPQoficial Instagram:@soyupq"
