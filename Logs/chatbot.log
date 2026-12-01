@@ -224,3 +224,185 @@
   - ubicacion: 10.06%
   - servicio_social: 0.03%
   Respuesta entregada: "Puedes contactar a la UPQ en el portal oficial upq.edu.mx. Teléfono: 442 101 9000 . Correo de informes: recepcion@upq.mx . Redes sociales oficiales: Facebook:@UPQoficial Instagram:@soyupq"
+2026-12-01 00:42:50 | INFO | Consulta del usuario
+  Pregunta: "Que licenciaturas están disponibles?"
+  Intención elegida: carreras (confianza: 73.97%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["disponibles", "estan", "licenciaturas"]
+  Similitud máxima con preguntas conocidas: 85.56%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - carreras: 73.97%
+  - acreditaciones: 24.20%
+  - estancias_estadia: 1.56%
+  Respuesta entregada: "La UPQ ofrece, entre otras: Ingeniería Mecatrónica, Ingeniería en Tecnología Automotriz, Licenciatura en Negocios Internacionales, Ingeniería en Tecnologías de la información e innovación digital, Ingeniería en inteligencia artificial y datos, Licenciatura en administración y Licenciatura en comercio internacional y aduanas"
+2026-12-01 00:42:57 | INFO | Consulta del usuario
+  Pregunta: "Que se puede estudiar?"
+  Intención elegida: carreras (confianza: 88.35%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["estudiar", "puede"]
+  Similitud máxima con preguntas conocidas: 77.31%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - carreras: 88.35%
+  - duracion_programas: 11.60%
+  - servicio_social: 0.03%
+  Respuesta entregada: "La UPQ ofrece, entre otras: Ingeniería Mecatrónica, Ingeniería en Tecnología Automotriz, Licenciatura en Negocios Internacionales, Ingeniería en Tecnologías de la información e innovación digital, Ingeniería en inteligencia artificial y datos, Licenciatura en administración y Licenciatura en comercio internacional y aduanas"
+2026-12-01 00:43:36 | INFO | Consulta del usuario
+  Pregunta: "Como les puedo hablar?\n"
+  Intención elegida: calendario (confianza: 70.81%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["puedo"]
+  Similitud máxima con preguntas conocidas: 42.46%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - calendario: 70.81%
+  - contacto: 28.79%
+  - carreras: 0.17%
+  Respuesta entregada: "El calendario escolar con fechas de inicio y fin de clases, periodos de exámenes, vacaciones y días inhábiles está publicado en https://www.upq.mx/#/"
+2026-12-01 00:43:41 | INFO | Consulta del usuario
+  Pregunta: "Como puedo hablar?\n"
+  Intención elegida: calendario (confianza: 70.52%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["puedo"]
+  Similitud máxima con preguntas conocidas: 43.03%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - calendario: 70.52%
+  - contacto: 29.08%
+  - carreras: 0.17%
+  Respuesta entregada: "El calendario escolar con fechas de inicio y fin de clases, periodos de exámenes, vacaciones y días inhábiles está publicado en https://www.upq.mx/#/"
+2026-12-01 00:43:50 | INFO | Consulta del usuario
+  Pregunta: "Como me puedo comunicar?\n"
+  Intención elegida: contacto (confianza: 89.51%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["puedo"]
+  Similitud máxima con preguntas conocidas: 62.44%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - contacto: 89.51%
+  - ubicacion: 9.66%
+  - modelo_competencias: 0.77%
+  Respuesta entregada: "Puedes contactar a la UPQ en el portal oficial upq.edu.mx. Teléfono: 442 101 9000 . Correo de informes: recepcion@upq.mx . Redes sociales oficiales: Facebook:@UPQoficial Instagram:@soyupq"
+2026-12-01 00:44:02 | INFO | Consulta del usuario
+  Pregunta: "Cuando inician las clases?"
+  Intención elegida: calendario (confianza: 94.61%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["clases"]
+  Similitud máxima con preguntas conocidas: 58.32%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - calendario: 94.61%
+  - horarios: 3.07%
+  - historia_modelo: 2.28%
+  Respuesta entregada: "El calendario escolar con fechas de inicio y fin de clases, periodos de exámenes, vacaciones y días inhábiles está publicado en https://www.upq.mx/#/"
+2026-12-01 00:44:08 | INFO | Consulta del usuario
+  Pregunta: "Vacaciones?\n"
+  Intención elegida: calendario (confianza: 81.80%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: ["vacaciones"]
+  Similitud máxima con preguntas conocidas: 76.80%
+  Umbral de similitud: 30.00%
+  Decisión: RESPONDER: confianza igual o mayor al umbral
+  Mejores intenciones:
+  - calendario: 81.80%
+  - infraestructura: 16.48%
+  - acreditaciones: 1.69%
+  Respuesta entregada: "El calendario escolar con fechas de inicio y fin de clases, periodos de exámenes, vacaciones y días inhábiles está publicado en https://www.upq.mx/#/"
+2026-12-01 00:44:28 | INFO | Consulta del usuario
+  Pregunta: "cuando?\n"
+  Intención elegida: calendario (confianza: 96.97%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 45.30%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - calendario: 96.97%
+  - historia_modelo: 2.61%
+  - duracion_programas: 0.38%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
+2026-12-01 00:44:31 | INFO | Consulta del usuario
+  Pregunta: "como?"
+  Intención elegida: contacto (confianza: 71.22%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 33.27%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - contacto: 71.22%
+  - modelo_competencias: 28.64%
+  - mision_vision: 0.10%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
+2026-12-01 00:44:33 | INFO | Consulta del usuario
+  Pregunta: "Donde?"
+  Intención elegida: ubicacion (confianza: 80.36%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 57.33%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - ubicacion: 80.36%
+  - mision_vision: 19.56%
+  - contacto: 0.04%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
+2026-12-01 00:44:35 | INFO | Consulta del usuario
+  Pregunta: "Chatito?"
+  Intención elegida: historia_modelo (confianza: 79.48%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 15.98%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - historia_modelo: 79.48%
+  - mision_vision: 20.45%
+  - contacto: 0.04%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
+2026-12-01 00:44:38 | INFO | Consulta del usuario
+  Pregunta: "Morita?"
+  Intención elegida: historia_modelo (confianza: 94.13%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 19.73%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - historia_modelo: 94.13%
+  - contacto: 5.63%
+  - mision_vision: 0.11%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
+2026-12-01 00:44:42 | INFO | Consulta del usuario
+  Pregunta: "Sigma sigma bot?"
+  Intención elegida: historia_modelo (confianza: 91.94%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 24.83%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - historia_modelo: 91.94%
+  - contacto: 6.06%
+  - mision_vision: 1.96%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
+2026-12-01 00:44:47 | INFO | Consulta del usuario
+  Pregunta: "Qu pedo mi pa?"
+  Intención elegida: contacto (confianza: 97.47%)
+  Umbral configurado: 35.00%
+  Términos reconocidos: []
+  Similitud máxima con preguntas conocidas: 27.37%
+  Umbral de similitud: 30.00%
+  Decisión: RECHAZAR: no hay términos informativos reconocidos
+  Mejores intenciones:
+  - contacto: 97.47%
+  - historia_modelo: 2.25%
+  - mision_vision: 0.13%
+  Respuesta entregada: "No encontré términos relacionados con la información de la UPQ. ¿Podrías reformular tu pregunta?"
