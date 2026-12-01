@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot UPQ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="contenedor-principal">
+    
+    <aside class="barra-lateral">
+      <div class="logo-lateral">
+        <p class="nombre-lateral">UPQ</p>
+        <img src="./Cardenal.png" alt="Cardenal">
+      </div>
+
+      <a href="/" class="boton-nuevo-chat">+ Nuevo chat</a>
+
+      <div class="info-lateral">
+        <p>Asistente Virtual</p>
+      </div>
+    </aside>
+
+    <main class="area-chat">
+      <div class="contenido-central">
+        <div class="escudo-central">
+          <img src="./UPQ-Logo.png" alt="Escudo UPQ">
+        </div>
+
+        <h1>¿Cuál es tu pregunta?</h1>
+        <p class="subtitulo">Escribe tus dudas sobre la Universidad.</p>
+      </div>
+
+      <div class="zona-input">
+        <form class="caja-pregunta" action="/preguntar" method="POST">
+          <input type="text" name="pregunta" placeholder="Escribe tu pregunta aquí..." required>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </main>
+
+  </div>
+
+</body>
+</html>
