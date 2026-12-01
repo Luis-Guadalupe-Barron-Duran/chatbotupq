@@ -10,9 +10,9 @@ import streamlit as st
 from sklearn.metrics.pairwise import cosine_similarity
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODELS_DIR = os.path.join(BASE_DIR, "Models")
+MODELS_DIR = os.path.join(BASE_DIR, "modelos")
 LOGS_DIR = os.path.join(BASE_DIR, "Logs")
-DATA_PATH = os.path.join(BASE_DIR, "Data", "Dataset_UPQ_v2.csv")
+DATA_PATH = os.path.join(BASE_DIR, "Data", "Dataset_UPQ_v5.csv")
 LOGO_UPQ = os.path.join(BASE_DIR, "Frontend", "Assets", "UPQ-Logo.png")
 LOGO_CARDENAL = os.path.join(BASE_DIR, "Frontend", "Assets", "Cardenal.png")
 
@@ -88,8 +88,8 @@ st.markdown("""
 
 @st.cache_resource
 def cargar_recursos():
-    modelo = joblib.load(os.path.join(MODELS_DIR, "modelo1.pkl"))
-    vectorizador = joblib.load(os.path.join(MODELS_DIR, "vectorizador1.pkl"))
+    modelo = joblib.load(os.path.join(MODELS_DIR, "modelo.pkl"))
+    vectorizador = joblib.load(os.path.join(MODELS_DIR, "vectorizador.pkl"))
     df = pd.read_csv(DATA_PATH)
     respuestas = (
         df.dropna(subset=["intencion", "respuesta"])
